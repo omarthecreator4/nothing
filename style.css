@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    font-family: 'ubuntu' , 'sans-serif';
+    padding: 0%;
+    margin: 0%;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+body{
+    background-image:linear-gradient(  rgba(161, 139, 98, 0.853) , black) ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 90%;
+    height: 640px;
+    background-image:
+    linear-gradient(rgba(87, 78, 61, 0.653) ,rgba(0, 0, 0, 0.604)),
+    url(f1\ the\ movie.jpg)
+}
+.container:hover{
+background-image:
+    linear-gradient(rgba(87, 78, 61, 0.653) ,rgba(9, 7, 7, 0.723)),
+    url(f1\ the\ movie.jpg)
+}
+header{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+    font-size: 30px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    width: 60%;
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom-color: white;
+}
+.content{
+    width: 50%;
+    margin-top: 50px;
+    padding: 30px;
+    color: beige;
+}
+content h2{
+    font-size: 100px;
+    text-transform: uppercase;
+}
+content p{
+    letter-spacing: 3px;
+    width: 400px;
+    padding: 20px 0;
+}
+.content button{
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 10px;
+}
+.content button:hover{
+    background-color: aliceblue;
+    color: black;
+}
